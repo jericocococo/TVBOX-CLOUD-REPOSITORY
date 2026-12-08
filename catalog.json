@@ -1,0 +1,10 @@
+{
+  "repository_name": "TVBOX CLOUD REPOSITORY",
+  "repository_version": "1.0.0",
+  "catalog_version": 1,
+  "application": {
+    "name": "TV BOX UNIVERSAL TOOLS",
+    "minimum_version": "1.0.0"
+  },
+  "models": []
+}
