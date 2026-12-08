@@ -2,9 +2,20 @@
   "repository_name": "TVBOX CLOUD REPOSITORY",
   "repository_version": "1.0.0",
   "catalog_version": 1,
+
   "application": {
     "name": "TV BOX UNIVERSAL TOOLS",
     "minimum_version": "1.0.0"
   },
-  "models": []
+
+  "models": [
+    {
+      "model_id": "ZTE_B866V2H",
+      "name": "ZTE B866V2H",
+      "manufacturer": "ZTE",
+      "version": "1.0.0",
+      "status": "development",
+      "manifest_url": "https://raw.githubusercontent.com/jericocococo/TVBOX-CLOUD-REPOSITORY/main/models/ZTE_B866V2H/manifest.json"
+    }
+  ]
 }
