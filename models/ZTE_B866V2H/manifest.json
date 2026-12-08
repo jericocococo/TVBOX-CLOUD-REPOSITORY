@@ -1,0 +1,26 @@
+{
+  "model_id": "ZTE_B866V2H",
+  "manufacturer": "ZTE",
+  "name": "ZTE B866V2H",
+  "version": "1.0.0",
+  "status": "development",
+  "description": "Modulo de soporte para ZTE B866V2H",
+
+  "modules": [
+    "flasher",
+    "adnl",
+    "logo_studio",
+    "partition_manager"
+  ],
+
+  "compatibility": {
+    "application": "TV BOX UNIVERSAL TOOLS",
+    "minimum_version": "1.0.0"
+  },
+
+  "package": {
+    "type": "zip",
+    "release": null,
+    "sha256": null
+  }
+}
