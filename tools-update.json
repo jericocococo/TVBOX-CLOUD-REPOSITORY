@@ -3,11 +3,11 @@
   "payload": {
     "product": "TVBOX_UNIVERSAL_TOOLS",
     "kind": "core-windows-x64",
-    "version": "1.4.1",
-    "url": "https://github.com/jericocococo/TVBOX-CLOUD-REPOSITORY/releases/download/v1.4.1/TVBOX_UNIVERSAL_TOOLS_SETUP_v1.4.1.exe",
-    "sha256": "7c3668040d153c01fb966cbfa1d407d113dbdfc1caf76c488371aae669c5a859",
-    "size": 75017523,
-    "notes": "Mejoras de interfaz y actualizador del sistema"
+    "version": "1.4.3",
+    "url": "https://github.com/jericocococo/TVBOX-CLOUD-REPOSITORY/releases/download/v1.4.3/TVBOX_UNIVERSAL_TOOLS_SETUP_v1.4.3.exe",
+    "sha256": "f541ea02f108d19dadb28c979ac68c09b6ac7f6860df39802305f7420d7e5d08",
+    "size": 75028646,
+    "notes": "Mejoras de estabilidad y actualización automática en rutas personalizadas."
   },
-  "signature": "PhppQG8EG/edG9dhTyCMG32VRAsOnBB4tNOdgPKUEKMrk4DnNVve+mPgnLKw4rUhGxjHC2+VMjx5KQVSpmQ+Bg=="
+  "signature": "SOK+hdASAXHHtcDSY4M3+5rsnJyk/Y4qC5Dc56AelcE2KrPc0Lpq3Yi6q/N9inovAezmZTveBEXAhjQl17FyAQ=="
 }
