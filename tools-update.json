@@ -3,11 +3,11 @@
   "payload": {
     "product": "TVBOX_UNIVERSAL_TOOLS",
     "kind": "core-windows-x64",
-    "version": "1.4.3",
-    "url": "https://github.com/jericocococo/TVBOX-CLOUD-REPOSITORY/releases/download/v1.4.3/TVBOX_UNIVERSAL_TOOLS_SETUP_v1.4.3.exe",
-    "sha256": "f541ea02f108d19dadb28c979ac68c09b6ac7f6860df39802305f7420d7e5d08",
-    "size": 75028646,
-    "notes": "Mejoras de estabilidad y actualización automática en rutas personalizadas."
+    "version": "1.4.4",
+    "url": "https://github.com/jericocococo/TVBOX-CLOUD-REPOSITORY/releases/download/v1.4.4/TVBOX_UNIVERSAL_TOOLS_SETUP_v1.4.4.exe",
+    "sha256": "30e9e7688fb7599cebb98a244ef6921f8063155bb4f8c6b2a12ad669e1527399",
+    "size": 74658877,
+    "notes": "Nuevo sistema de módulos privados online, permisos individuales por licencia, instalación, actualización y eliminación de módulos. Mejoras de interfaz, compatibilidad y estabilidad general."
   },
-  "signature": "SOK+hdASAXHHtcDSY4M3+5rsnJyk/Y4qC5Dc56AelcE2KrPc0Lpq3Yi6q/N9inovAezmZTveBEXAhjQl17FyAQ=="
+  "signature": "cSsTOTRFYE9BZkeC+As4wjgQNKN5kDAd2z/PKt7Vu78YgTdtmYO4As0w1JkPm4HUVhNUCHY+xcQ+o4XFQ0HyAA=="
 }
