@@ -1,0 +1,20 @@
+{
+  "kid": "972E69D8E01D2BF5",
+  "payload": {
+    "product": "TVBOX_UNIVERSAL_TOOLS",
+    "kind": "module-catalog-windows-x64",
+    "models": [
+      {
+        "model_id": "zte_b866v2h",
+        "name": "ZTE B866V2H",
+        "version": "1.0.4",
+        "min_core": "1.4.4",
+        "url": "https://autumn-shape-6548.ninataypejuan92.workers.dev/modules/download",
+        "sha256": "3ee77b5cbe6159711bac9ef76e1be69321dfc9c26264b67d6ecd2f10b3947425",
+        "size": 2019461,
+        "notes": "ZTE B866V2H modulo nativo con autorizacion online"
+      }
+    ]
+  },
+  "signature": "2ebdnYUoqBViZksD+tdCX+U5zpA45Gg77dTNsOitwKxYf9RWSGhiY/vtH9A+Rz8mWVrREtnVyCN+bTnU82NPDQ=="
+}
