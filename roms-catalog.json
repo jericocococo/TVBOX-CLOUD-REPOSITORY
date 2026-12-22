@@ -1,0 +1,45 @@
+{
+  "kid": "972E69D8E01D2BF5",
+  "payload": {
+    "product": "TVBOX_UNIVERSAL_TOOLS",
+    "kind": "rom-catalog-v1",
+    "roms": [
+      {
+        "id": "b866v2h-androidtv-a14-zteb866v2h",
+        "model_id": "zte_b866v2h",
+        "name": "ANDROID TV 14",
+        "android": "14",
+        "version": "1.0",
+        "drive_id": "1dR0qy13PoBg55hulBkoyOJxT-nwBqpoJ",
+        "resource_key": "",
+        "archive_name": "ANDROIDTV A14 ZTEB866V2H.7z",
+        "size": 711119495,
+        "sha256": "9980c3eef9b80c20f57780e891ec56b312ee6823c10e8f3cf60406d5a828c422",
+        "images": {
+          "boot.img": 67108864,
+          "bootloader.img": 4194304,
+          "conf.img": 4194304,
+          "cri_data.img": 8388608,
+          "dtbo.img": 2097152,
+          "env.img": 8388608,
+          "frp.img": 2097152,
+          "logo.img": 8388608,
+          "metadata.img": 16777216,
+          "misc.img": 2097152,
+          "odm_ext.img": 16777216,
+          "oem.img": 33554432,
+          "param.img": 16777216,
+          "reserved.img": 67108864,
+          "rsv.img": 16777216,
+          "super.img": 1756599020,
+          "tee.img": 33554432,
+          "vbmeta.img": 2097152,
+          "vbmeta_system.img": 2097152,
+          "vendor_boot.img": 25165824
+        },
+        "notes": "ROM personalizada ZTE B866V2H"
+      }
+    ]
+  },
+  "signature": "gHWi49o4He3zDGYz8VvvsRCCbxd4qXa9i6R7dmDrIxhHWEd0ReKoUyRWsk5KXHcTsHABT7yYdYYNyBvxvwKvDQ=="
+}
